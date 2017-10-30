@@ -12,6 +12,8 @@ Check out the user stories for the overall and detailed picture.
 
 create a link to another wiki page or url for bookmark purposes
 
+[[hier klicken um zur ersten user story zu kommen|UserStory1]]
+
 ## technicalities
 
 check out these pages for stuff on languages, hardware and front-end
