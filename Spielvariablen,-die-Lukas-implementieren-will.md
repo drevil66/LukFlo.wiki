@@ -16,4 +16,9 @@
 * strategische Ressourcen - können erhandelt oder erobert werden
 * Fortschritt events - verbilligen ein Upgrade wenn man X erfüllt (z.B. Handel existent verbilligt RAd)
 
+#Spielkonzepte die im Kopf schwirren
+* Wissenschaftler erwerben wissen bis zu einem maximum basierend auf den existenten Techs
+* Forschungen werden erworben indem die notwendige Menge Wissenschaftler permanent auf das Projekt geschoben werden
+* tot wird abgeschafft, weil zu verwirrend
+
 to be continued
